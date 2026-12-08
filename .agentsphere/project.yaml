@@ -1,0 +1,14 @@
+schemaVersion: 2
+rationale: throwaway repo for K2e live proof
+components:
+  - name: app
+    path: .
+    toolchain:
+      image: agentsphere/sandbox-polyglot
+    verify:
+      - python -c "print('ok')"
+    artifacts_ignore: []
+definition_of_done:
+  - verify green
+network:
+  needs: []
